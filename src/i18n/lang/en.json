@@ -1,0 +1,18 @@
+{
+  "app.counter.label": {
+    "defaultMessage": "{count, plural, =0 {No clicks yet} one {# click} other {# clicks}}",
+    "description": "Counter button label. An ICU plural so each language supplies its own plural forms."
+  },
+  "app.editPrompt": {
+    "defaultMessage": "Edit <code>src/App.tsx</code> and save to test HMR",
+    "description": "Explains how to trigger hot module replacement"
+  },
+  "app.footer.today": {
+    "defaultMessage": "Today is {today}",
+    "description": "Footer line showing today's date in the active locale"
+  },
+  "app.title": {
+    "defaultMessage": "Get started",
+    "description": "Main landing-page heading"
+  }
+}
