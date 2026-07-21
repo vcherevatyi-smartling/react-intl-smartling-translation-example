@@ -1,0 +1,18 @@
+{
+  "app.counter.label": {
+    "defaultMessage": "{count, plural, =0 {No clicks yet} one {# click} other {# cliques}}",
+    "description": "Etiqueta do botão de contador. Um plural ICU para que cada idioma forneça as suas próprias formas plurais."
+  },
+  "app.editPrompt": {
+    "defaultMessage": "Editar <code>src/App.tsx</code> e guardar para testar o HMR",
+    "description": "Explica como acionar a substituição de módulo a quente"
+  },
+  "app.footer.today": {
+    "defaultMessage": "Hoje é {today}",
+    "description": "Linha de rodapé que mostra a data de hoje na localização ativa"
+  },
+  "app.title": {
+    "defaultMessage": "Começar",
+    "description": "Título Principal da Página de Destino"
+  }
+}
