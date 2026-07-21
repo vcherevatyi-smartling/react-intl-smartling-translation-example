@@ -1,0 +1,14 @@
+{
+  "app.counter.label": {
+    "defaultMessage": "{count, plural, =0 {Ще немає кліків} {# клік} {# кліки} one {# кліків} other {# cliques}}"
+  },
+  "app.editPrompt": {
+    "defaultMessage": "Edite <code>src/App.tsx</code> e guarde para verificar HMR"
+  },
+  "app.footer.today": {
+    "defaultMessage": "Hoje é {today}"
+  },
+  "app.title": {
+    "defaultMessage": "Começar"
+  }
+}
